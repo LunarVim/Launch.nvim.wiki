@@ -1,1 +1,7 @@
 # Welcome to the nvim-basic-ide wiki!
+
+This place serves as a documentation for our decisions in nvim-basic-ide and why we do the things we do.
+
+
+## Changes
+Why we swtiched from [Packer to Lazy](packer_to_lazy).
