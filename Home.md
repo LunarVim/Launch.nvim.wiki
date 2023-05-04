@@ -4,4 +4,5 @@ This place serves as a documentation for our decisions in nvim-basic-ide and why
 
 
 ## Changes
-Why we swtiched from [Packer to Lazy](packer_to_lazy).
+- Why we swtiched from [Packer to Lazy](packer_to_lazy) 
+- Our configured and setup out NeoVim [configuraton](config_tree)
