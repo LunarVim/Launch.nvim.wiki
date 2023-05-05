@@ -64,6 +64,7 @@ First we will make a file in [lua/user](https://github.com/LunarVim/nvim-basic-i
 
 local M = {
 	"nvim-neorg/neorg",
+    commit = "6aa9fd303c807ed1ca3fb15cdeab1e322d02fd31", -- we give it a commit hash ourself
 	ft = "norg",
 	cmd = "Neorg",
 	build = ":Neorg sync-parsers",
