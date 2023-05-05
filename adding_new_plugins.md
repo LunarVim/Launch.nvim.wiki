@@ -57,10 +57,11 @@ You can see that the general structuring of file is same, we just defined the pl
 
 Let's say you want to add a new plugin to this config Here's how your process could look like.
 
-First let's add [neorg](https://github.com/nvim-neorg/neorg) plugin, which is a plugin used for note-taking and organizing.<br>
-First we will make a file in [lua/user](https://github.com/LunarVim/nvim-basic-ide/tree/master/lua/user) called as neorg.lua and Make a function `M` and place everything that [Neorg's Readme](https://github.com/nvim-neorg/neorg#-installationquickstart) recommends.
+let's add [neorg](https://github.com/nvim-neorg/neorg) plugin, which is a plugin used for note-taking and organizing.<br>
+First we will make a file in [lua/user](https://github.com/LunarVim/nvim-basic-ide/tree/master/lua/user) called as `neorg.lua` and Make a function `M` and place everything that [Neorg's Readme](https://github.com/nvim-neorg/neorg#-installationquickstart) recommends.
 
 ```lua
+
 local M = {
 	"nvim-neorg/neorg",
 	ft = "norg",
@@ -103,3 +104,5 @@ function M.config()
     }
 end
 ```
+
+After making the file when you will reopen neovim lazy will install the plugin and apply its config itself and voila you have added a new plugin to the config<br>
