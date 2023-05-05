@@ -33,7 +33,7 @@ return M
 ```
 
 Now in your plugin file it's not necessary to use all the options used here. <br>
-Most of the time the plugin's readme will have all the things needed in its installation section, So you could just copy and paste it in the `M` table, we will show it how you would do it in the next section.
+Most of the time the plugin's readme will have all the things needed in its installation section, So you could just copy and paste it in the `M` table, we will show it how you would do it in the next section. I would recommend you go and read look at the [lazy.nvim documentation](https://github.com/folke/lazy.nvim) to learn more about it.
 
 Heres how the simplest config in this config looks like [which-key.lua](https://github.com/LunarVim/nvim-basic-ide/blob/master/lua/user/which-key.lua) is a good example in this config
 
