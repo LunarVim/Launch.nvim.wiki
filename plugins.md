@@ -27,6 +27,7 @@ vim.api.nvim_create_autocmd({ "VimEnter" }, {
 	end,
 })
 ```
+![image](https://github.com/LunarVim/nvim-basic-ide/assets/46407603/86faa575-a83a-421e-9b82-fed124a31866)
 
 
 ## Changing Indentline line coloring
