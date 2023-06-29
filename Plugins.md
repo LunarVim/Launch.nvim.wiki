@@ -1,4 +1,4 @@
-# Plugins
+# Plugin Specific TroubleShooting / Customizing
 
 We will share here customizing or special problem solving know-hows related to plugins
 
