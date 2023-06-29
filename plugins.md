@@ -55,8 +55,14 @@ If you have followed the [indentline setup](https://github.com/LunarVim/nvim-bas
 ```
 
 The second line effects unselected indent line colouring and in case you dont like it you can change it as well by commenting out and set the colours as you like
-There are also more coloring options that can be set like different colors for each indent level..etc
-For those you should refer to plugins page ;
+
+Before the change ; 
+![image](https://github.com/LunarVim/nvim-basic-ide/assets/46407603/1abf673a-715f-4799-8e2f-7001e83bdf31)
+
+After the change;
+![image](https://github.com/LunarVim/nvim-basic-ide/assets/46407603/04e38420-930a-4fcd-a9f0-8e60f804ea91)
+
+There are also more coloring options that can be set like different colors for each indent level..etc. For those you should refer to plugins page ;
 [lukas-reineke/indent-blankline.nvim](https://github.com/lukas-reineke/indent-blankline.nvim)
 
 
