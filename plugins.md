@@ -28,8 +28,6 @@ vim.api.nvim_create_autocmd({ "VimEnter" }, {
 })
 ```
 
-![illuminate/underlined](./illuminate-underline.png)
-
 
 ## Changing Indentline line coloring
 
