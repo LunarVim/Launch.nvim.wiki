@@ -2,9 +2,9 @@
 
 We will share here customizing or special problem solving know-hows related to plugins
 
-## Changing Illimunate highlighting
+## Changing Illuminate highlighting
 
-If you have followed the [illimunate.lua](https://github.com/LunarVim/nvim-basic-ide/blob/master/lua/user/illuminate.lua) to configure your "RRethy/vim-illuminate" plugin and also used the same [autocommands](https://github.com/LunarVim/nvim-basic-ide/blob/master/lua/autocommands.lua) including this
+If you have followed the [illuminate.lua](https://github.com/LunarVim/nvim-basic-ide/blob/master/lua/user/illuminate.lua) page to configure your "RRethy/vim-illuminate" plugin and also used the same [autocommands](https://github.com/LunarVim/nvim-basic-ide/blob/master/lua/autocommands.lua) including this
 
 ```lua
 vim.api.nvim_create_autocmd({ "VimEnter" }, {
@@ -15,7 +15,7 @@ vim.api.nvim_create_autocmd({ "VimEnter" }, {
 
 ```
 
-you might notice when your cursor is on a variable it highlights all references to that within the same buffer, if you want to disable highlight and have underlined instead then you can simply add those autocommand in your autocommand.lua file
+you might notice when your cursor is on a variable it highlights all references to that within the same buffer; if you want to disable highlight and have underlined instead then you can simply add those autocommand in your autocommand.lua file
 
 ```lua
 vim.api.nvim_create_autocmd({ "VimEnter" }, {
