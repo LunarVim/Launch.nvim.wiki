@@ -36,10 +36,12 @@ If you have followed the [indentline setup](https://github.com/LunarVim/nvim-bas
 
 ```lua
     M.config()
-        vim.api.nvim_set_hl(0, "IndentBlanklineContextChar", { fg = "#3b4261", nocombine = true })
-        -- vim.api.nvim_set_hl(0, "IndentBlanklineChar", { fg = "#1d2228", nocombine = true })
+        vim.api.nvim_set_hl(0, "IndentBlanklineContextChar", { fg = "#737aa2", nocombine = true })
+	vim.api.nvim_set_hl(0, "IndentBlanklineChar", { fg = "#3b4261", nocombine = true })
+
         require("indent_blankline").setup {
            char = "▏",
+           context_char = "▏",
            show_trailing_blankline_indent = false,
            show_first_indent_level = true,
            use_treesitter = true,
